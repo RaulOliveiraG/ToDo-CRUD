@@ -1,0 +1,10 @@
+﻿namespace MeuTodo.Models
+{
+    public class ToDo
+    {
+        public int Id { get; set; }
+        public string? Title { get; set; }
+        public bool Done { get; set; }
+        public DateTime date { get; set; } = DateTime.Now;
+    }
+}
